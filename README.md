@@ -135,7 +135,7 @@ For Ubuntu 24.04 native amd64 source builds with OC enabled:
 ```bash
 sudo apt-get update
 sudo apt-get install -y \
-  clang-18 cmake git libcurl4-openssl-dev libgmp-dev \
+  clang-18 clang-tools-18 cmake git libcurl4-openssl-dev libgmp-dev \
   llvm-14-dev ninja-build python3-numpy zlib1g-dev
 cmake -S . -B build/ubuntu24 -G Ninja \
   -DCMAKE_BUILD_TYPE=Release \
